@@ -1,6 +1,6 @@
 # Maryna Poplavets
 
-**Full-Stack Developer: Automation, Frontend, Next.js, TypeScript**
+**Full-Stack Developer: Automation, PostgreSQL, React, Next.js, TypeScript**
 
 I build web products end to end: interfaces, payments, admin tools, email automation and AWS deployment. I have a degree in design.
 
